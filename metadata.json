@@ -1,0 +1,6 @@
+{
+  "name": "QA Architect Career Intelligence Dashboard",
+  "description": "Career intelligence hub for senior QA/SDET architects. Features resume tailoring, job search dashboard, stale application tracking, and an auditable job scraping sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
